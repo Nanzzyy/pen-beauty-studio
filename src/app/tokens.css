@@ -1,0 +1,9 @@
+:root {
+ --color-background:#F8F4EF; --color-background-secondary:#E9DED3;
+ --color-accent:#BC8D8D; --color-primary:#855B59; --color-text:#30231F;
+ --color-text-secondary:#78665D; --color-surface:#FFFFFF; --color-gold:#B69A72;
+ --radius-sm:4px; --radius-md:8px; --radius-lg:16px; --radius-full:9999px;
+ --container-width:1440px; --section-spacing:clamp(64px,9vw,144px);
+ --ease-premium:cubic-bezier(.22,1,.36,1);
+ --font-display:'Cormorant Garamond',Georgia,serif; --font-body:Manrope,system-ui,sans-serif;
+}

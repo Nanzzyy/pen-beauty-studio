@@ -1,0 +1,9 @@
+.git
+.next
+node_modules
+*.tsbuildinfo
+playwright-report
+test-results
+.env*
+.vercel
+pen-beauty-studio-kit
